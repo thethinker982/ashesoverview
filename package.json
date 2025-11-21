@@ -1,0 +1,21 @@
+{
+  "name": "ashes-history-website",
+  "version": "1.0.0",
+  "description": "A website displaying The Ashes series from 2000 onwards with important matches and stats",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "cricket",
+    "ashes",
+    "england",
+    "australia",
+    "history",
+    "statistics"
+  ],
+  "author": "Website Creator",
+  "license": "MIT",
+  "dependencies": {}
+}
